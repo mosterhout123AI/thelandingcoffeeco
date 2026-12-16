@@ -1,0 +1,7 @@
+cd /Users/warrior2017-1/projects/slunks-market
+git add next.config.ts src/app/layout.tsx src/components/layout/header.tsx src/components/layout/mobile-header.tsx src/components/layout/footer.tsx src/components/layout/bottom-nav.tsx src/app/the-landing
+git commit -m "The Landing Coffee Co: economics lab shell, remove CTP chrome, root redirect"
+cd /Users/warrior2017-1/projects/slunks-market
+git remote rename origin origin-old 2>/dev/null || true
+git remote add origin https://github.com/<YOUR_GITHUB_USERNAME>/<NEW_REPO_NAME>.git
+git push -u origin HEAD
