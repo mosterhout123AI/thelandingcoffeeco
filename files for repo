@@ -1,4 +1,5 @@
 cd /Users/warrior2017-1/projects/slunks-market
+git status
 git add next.config.ts src/app/layout.tsx src/components/layout/header.tsx src/components/layout/mobile-header.tsx src/components/layout/footer.tsx src/components/layout/bottom-nav.tsx src/app/the-landing
 git commit -m "The Landing Coffee Co: economics lab, clean shell, root redirect"
 git push
